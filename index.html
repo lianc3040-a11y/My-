@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maison Textile Luxe</title>
+  <meta name="description" content="Site web professionnel luxe" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafafa;
+      --brand-dark: #020617;
+      --brand-gold: #d4af37;
+      --white: #ffffff;
+      --whatsapp-green: #25D366;
+      --text: #111;
+      --muted-on-dark: #aaa;
+    }
+
+    /* Skip link (visually hidden until focused) */
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .skip-link:focus,
+    .skip-link:active {
+      position: static;
+      width: auto;
+      height: auto;
+      left: 0;
+      margin: 8px;
+      padding: 8px 12px;
+      background: var(--brand-dark);
+      color: var(--white);
+      z-index: 1000;
+      border-radius: 4px;
+    }
+
+    body { margin: 0; font-family: Inter, sans-serif; color: var(--text); background: var(--bg); line-height: 1.4; }
+    header { background: linear-gradient(135deg, var(--brand-dark), #111827); color: var(--white); padding: 80px 20px; text-align: center; }
+    header h1 { font-family: 'Playfair Display', serif; font-size: 42px; margin-bottom: 10px; }
+    nav { margin-top: 12px; }
+    nav a { color: var(--brand-gold); margin: 0 14px; text-decoration: none; letter-spacing: 1px; }
+    main { padding: 80px 20px; max-width: 1100px; margin: auto; }
+    h2 { font-family: 'Playfair Display', serif; font-size: 32px; margin-bottom: 30px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
+    .card { background: var(--white); border-radius: 16px; padding: 30px; box-shadow: 0 20px 40px rgba(0,0,0,.08); }
+    .card h3 { font-family: 'Playfair Display', serif; }
+    .cta { background: var(--brand-dark); color: var(--white); text-align: center; padding: 90px 20px; }
+    .cta h2 { color: var(--brand-gold); }
+    /* Generic button-styled anchor and actual buttons */
+    .btn, button {
+      display: inline-block;
+      background: var(--brand-gold);
+      color: var(--brand-dark);
+      text-decoration: none;
+      border: none;
+      padding: 14px 26px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 1rem;
+      text-align: center;
+    }
+    .whatsapp {
+      background: var(--whatsapp-green);
+      color: var(--white);
+    }
+
+    .btn:hover,
+    button:hover { opacity: .95; }
+
+    /* Visible focus for keyboard users */
+    .btn:focus-visible,
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid color-mix(in srgb, var(--brand-gold) 30%, transparent);
+      outline-offset: 3px;
+    }
+
+    footer { background: var(--brand-dark); color: var(--muted-on-dark); text-align: center; padding: 30px; font-size: 14px; }
+
+    /* Responsive tweaks */
+    @media (max-width: 420px) {
+      header { padding: 48px 12px; }
+      .cta { padding: 48px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+  <header role="banner">
+    <h1>Maison Textile Luxe</h1>
+    <p>Tissus d’exception • Qualité premium • Élégance intemporelle</p>
+    <nav aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Nos Tissus Haut de Gamme</h2>
+      <div class="services">
+        <article class="card" aria-labelledby="silk-title">
+          <h3 id="silk-title">Tissu Soie Premium</h3>
+          <p>Soie raffinée, douce et brillante, idéale pour créations luxueuses.</p>
+          <p><strong>Qualité :</strong> Supérieure</p>
+          <p><strong>Prix :</strong> Sur demande</p>
+          <a class="btn whatsapp" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </article>
+
+        <article class="card" aria-labelledby="cotton-title">
+          <h3 id="cotton-title">Coton Égyptien</h3>
+          <p>Fibre naturelle haut de gamme offrant confort et durabilité.</p>
+          <p><strong>Qualité :</strong> Premium</p>
+          <p><strong>Prix :</strong> Sur demande</p>
+          <a class="btn whatsapp" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </article>
+
+        <article class="card" aria-labelledby="velvet-title">
+          <h3 id="velvet-title">Velours Prestige</h3>
+          <p>Tissu noble au toucher luxueux pour ameublement et mode.</p>
+          <p><strong>Qualité :</strong> Luxe</p>
+          <p><strong>Prix :</strong> Sur demande</p>
+          <a class="btn whatsapp" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" aria-labelledby="apropos-heading">
+      <h2 id="apropos-heading">À propos</h2>
+      <p>Maison Prestige incarne le savoir-faire, l’élégance et la perfection. Nous accompagnons nos clients avec une approche raffinée et personnalisée.</p>
+    </section>
+
+    <section class="cta" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Privé</h2>
+      <p>Email : <a href="mailto:contact@maisonprestige.com">contact@maisonprestige.com</a> | Téléphone : <a href="tel:+212600000000">+212 6 00 00 00 00</a></p>
+      <button type="button" class="btn" aria-label="Prendre rendez-vous">Prendre rendez-vous</button>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>© 2025 Maison Prestige — Luxe & Excellence</p>
+  </footer>
+</body>
+</html>
